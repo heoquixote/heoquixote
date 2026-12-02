@@ -11,6 +11,9 @@
   <a href="https://www.salesforce.com/trailblazer/hote"><img src="https://img.shields.io/badge/Trailblazer-0D1117?style=for-the-badge&logo=salesforce&logoColor=00A1E0" alt="Trailblazer"></a>
 </p>
 
+<p><b>허진성 (Hote)</b> · <a href="https://www.data-learners.com/">데이터러너즈(Data Learners)</a> 대표 강사<br/>
+SQL · Python · Tableau · 통계 · 머신러닝 · n8n AI 업무 자동화 실무 교육 · 2026–2027 Tableau Ambassador · n8n Ambassador</p>
+
 </div>
 
 ```python
@@ -39,7 +42,7 @@ class DataLearners:
 
 | Project | Description | Stack |
 |:--|:--|:--|
-| 🎓 [**data-learners.com**](https://github.com/heoquixote/heoquixote.github.io) | 실무 프로젝트 기반 데이터 교육 사이트 | `HTML` `GitHub Pages` |
+| 🎓 [**data-learners.com**](https://www.data-learners.com/) ([repo](https://github.com/heoquixote/heoquixote.github.io)) | 허진성 강사의 데이터러너즈(Data Learners) 실무 데이터 교육 사이트 | `HTML` `GitHub Pages` |
 | 🏭 [**predictive-maintenance-action-center**](https://github.com/heoquixote/predictive-maintenance-action-center) | 설비 센서 데이터를 경보·후속 조치로 연결하는 예지보전 분석 제품 | `JavaScript` `Analytics` |
 | 📈 [**invest-dashboard**](https://github.com/heoquixote/invest-dashboard) | 투자 지표 탐색·모니터링 대시보드 | `JavaScript` `Dashboard` |
 | 💬 [**n8n-chat-demo**](https://github.com/heoquixote/n8n-chat-demo) | n8n Chat Trigger + `@n8n/chat` 임베드 데모 | `n8n` `GitHub Pages` |
