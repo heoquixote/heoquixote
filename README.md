@@ -11,7 +11,7 @@
   <a href="https://www.salesforce.com/trailblazer/hote"><img src="https://img.shields.io/badge/Trailblazer-0D1117?style=for-the-badge&logo=salesforce&logoColor=00A1E0" alt="Trailblazer"></a>
 </p>
 
-<p><b>허진성 (Hote)</b> · <a href="https://www.data-learners.com/">데이터러너즈(Data Learners)</a> 대표 강사<br/>
+<p><b>허진성 (Hote)</b> · <a href="https://www.data-learners.com/">데이터러너즈(Data Learners)</a> 대표<br/>
 SQL · Python · Tableau · 통계 · 머신러닝 · n8n AI 업무 자동화 실무 교육 · 2026–2027 Tableau Ambassador · n8n Ambassador</p>
 
 </div>
